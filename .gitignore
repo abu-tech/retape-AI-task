@@ -1,0 +1,27 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Pytest cache
+.pytest_cache/
+
+# macOS system files
+.DS_Store
+
+# Claude Code internal files
+.claude/
+
+# Personal notes
+EXPLANATION.md
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
